@@ -55,7 +55,7 @@
 ### Dia 2: 11/12/2026
 | Membro | O que fiz | O que vou fazer | Impedimentos |
 |---|---|---|---|
-| `<A>` | Repositório criado e `processo.md` enviado | Quadro, requisitos e casos de uso | Campo Iteration limitado a 2 sprints |
+| Nome do Membro A | Criei o repositório e enviei o processo.md e a pasta sprints; configurei o quadro e o campo Iteration; criei as 14 issues e atribuí-lhes a Sprint 5; preparei o sprints/sprint-5.md e enviei o ramo do planeamento | Abrir o PR do planeamento; requisitos e casos de uso (#3); protótipo da interface (#5) | O campo Iteration do GitHub só permitiu criar poucas sprints e não deixou editar as datas |
 | `<B>` | `<preencher>` | `<preencher>` | `<preencher>` |
 
 ### Dia 3: 12/12/2026
