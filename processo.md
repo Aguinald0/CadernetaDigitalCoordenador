@@ -98,7 +98,7 @@ Fonte: The Kanban Guide (kanbanguides.org); GitHub Docs «Customizing the board 
 
 | Prática | Como aparece no quadro |
 |---|---|
-| Definir e visualizar o fluxo de trabalho | Colunas do quadro e vistas «Lista do produto» e «Sprint actual». |
+| Definir e visualizar o fluxo de trabalho | Colunas do quadro («Lista do produto», «A fazer», «Em curso», «Em revisão», «Feito») e vistas «Lista do produto» e «Sprint actual». |
 | Gerir activamente os itens em curso | Limite de WIP em «Em curso», acompanhamento da idade dos itens, revisão diária do quadro. |
 | Melhorar o fluxo | Medidas de fluxo no fim de cada sprint, discutidas na retrospectiva. |
 
@@ -112,10 +112,10 @@ Fonte: The Kanban Guide (kanbanguides.org); GitHub Docs «Customizing the board 
 | Em revisão | …existe PR aberto à espera de revisão de um colega. |
 | Feito | …cumpre a Definição de Pronto e o PR foi integrado. |
 
-**Limite de trabalho em curso (WIP) para «Em curso»:** `<N>` itens.
-*<Justificação do grupo: por exemplo, nº de membros, para que ninguém tenha mais de um item de cada vez; evita começar muita coisa e não acabar.>*
+**Limite de trabalho em curso (WIP) para «Em curso»:** `2` itens (1 por membro).
+*Justificação: Como o grupo é composto por dois membros, o limite de 2 itens garante que cada membro se foca em concluir uma única tarefa antes de iniciar outra, evitando dispersão de esforço e acumulação de trabalho inacabado.*
 
-**Regras adicionais:** *ninguém puxa um novo item sem antes ver se há PRs por rever; o limite aplica-se a «Em curso» e «Em revisão» em conjunto?* `<decidir>`
+**Regras adicionais:** Ninguém puxa um novo item de «A fazer» sem antes verificar se há PRs em «Em revisão» do colega. O limite de 2 itens aplica-se à coluna «Em curso», mantendo também no máximo 2 itens acumulados em «Em revisão» para evitar gargalos na integração.
 
 > 📷 *Inserir imagem do quadro no relatório.*
 
@@ -125,22 +125,20 @@ Fonte: The Kanban Guide (kanbanguides.org); GitHub Docs «Customizing the board 
 
 Fonte: Ahmad, Markkula e Oivo (2013), *Kanban in software development: A systematic literature review*, SEAA.
 
-*Esta secção deve ser escrita **depois de ler** o resumo, a discussão e as conclusões do artigo. Não copiar de IA sem verificar no artigo.*
-
-- **Benefícios relatados (2):** `<benefício 1>`; `<benefício 2>`
-- **Desafios relatados (2):** `<desafio 1>`; `<desafio 2>`
-- **Desafio que esperamos enfrentar:** `<escolha>`
-- **O que vamos fazer para o reduzir:** `<acção concreta e verificável>`
+- **Benefícios relatados (2):** Aumento da visibilidade e transparência do fluxo de trabalho para toda a equipa; melhor controlo do fluxo e redução de gargalos através da limitação do trabalho em curso (WIP).
+- **Desafios relatados (2):** Dificuldade na transição cultural e na definição adequada dos limites de WIP iniciais; falta de disciplina na actualização contínua do quadro e risco de acumulação de tarefas na fase final quando o prazo é curto.
+- **Desafio que esperamos enfrentar:** Acumulação de tarefas na coluna «Em revisão» e atraso na actualização do quadro devido ao arranque tardio do projecto (na Sprint 5).
+- **O que vamos fazer para o reduzir:** Verificar o quadro diariamente antes do registo da reunião diária no `sprints/sprint-5.md` e obrigar à revisão de qualquer PR pendente do colega antes de abrir um novo ramo.
 
 **Revisão por retrospectiva**
 
 | Sprint | O desafio manteve-se? | Evidência (medidas de fluxo/observação) | Ajuste |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
+| 1 | N/A | Arrancámos o projecto na Sprint 5 (11/12/2026) | Registo transparente do arranque tardio |
+| 2 | N/A | Arrancámos o projecto na Sprint 5 (11/12/2026) | Registo transparente do arranque tardio |
+| 3 | N/A | Arrancámos o projecto na Sprint 5 (11/12/2026) | Registo transparente do arranque tardio |
+| 4 | N/A | Arrancámos o projecto na Sprint 5 (11/12/2026) | Registo transparente do arranque tardio |
+| 5 | *(Preencher no dia 13/12)* | *(Preencher com métricas da Sprint 5)* | *(Preencher na retrospectiva)* |
 
 ---
 
@@ -152,10 +150,10 @@ Fontes: The Scrum Guide 2020; The Kanban Guide; The Kanban Guide for Scrum Teams
 
 | Aspecto | Scrum | Kanban |
 |---|---|---|
-| Ritmo das entregas | `<preencher>` | `<preencher>` |
-| Responsabilidades | `<preencher>` | `<preencher>` |
-| Mudanças a meio do ciclo | `<preencher>` | `<preencher>` |
-| Medidas usadas | `<preencher>` | `<preencher>` |
+| Ritmo das entregas | Ciclos fixos (*Sprints*) com incremento potencialmente utilizável no fim de cada ciclo. | Fluxo contínuo, sem iterações ou datas de entrega prescritas. |
+| Responsabilidades | Três responsabilidades definidas: *Product Owner*, *Scrum Master* e *Developers*. | Não prescreve papéis ou responsabilidades específicas. |
+| Mudanças a meio do ciclo | Evitam-se mudanças que comprometam o Objectivo da Sprint. | Mudanças permitidas a qualquer momento, desde que haja capacidade dentro do limite de WIP. |
+| Medidas usadas | Velocidade e cumprimento do Objectivo da Sprint. | Trabalho em curso (WIP), Débito (*Throughput*), Idade do item em curso e Tempo de ciclo (*Cycle Time*). |
 
 **O que vem de cada um**
 - **Do Scrum:** sprints, as três responsabilidades, os cinco eventos, os três artefactos e compromissos.
@@ -177,9 +175,9 @@ Cada ferramenta acrescentada deve **estar a funcionar, ser usada por todos, ter 
 | Git e GitHub | Código, ramos, PRs, revisão | Todos | Histórico e PRs | Obrigatória |
 | GitHub Projects | Quadro Kanban | Todos | Imagens do quadro | Obrigatória |
 | WhatsApp | Dúvidas e demo ao coordenador | Todos | Capturas de ecrã | Canal indicado no enunciado |
-| `<Figma / outro>` | Protótipo da interface | `<quem>` | `<link>` | `<porquê>` |
-| `<Vercel / outro>` | Publicação (opcional) | `<quem>` | `<URL>` | `<porquê>` |
-| `<IA: nome>` | Apoio (ver secção 9) | Todos | Declaração no relatório | Obrigatória como apoio |
+| Mermaid (Markdown) | Diagrama de casos de uso | Todos | `docs/requisitos.md` | Versionável directamente no repositório e renderizado pelo GitHub |
+| Vercel | Publicação online (opcional) | Todos | URL da aplicação | Valorizada na avaliação (+5%) e permite testar no telemóvel |
+| Google Gemini | Apoio (ver secção 9) | Todos | Declaração no relatório | Obrigatória como apoio |
 
 ---
 
@@ -196,15 +194,12 @@ Cada ferramenta acrescentada deve **estar a funcionar, ser usada por todos, ter 
 
 | Campo | Resposta |
 |---|---|
-| Ferramenta | `<nome>` |
-| Data | `<dd/mm/2026>` |
+| Ferramenta | Google Gemini |
+| Data | 11/12/2026 |
 | Pergunta | «Quais são os papéis do Scrum e os seus eventos?» |
-| Resposta obtida | `<colar>` |
-| Diferença, omissão ou termo desactualizado | `<ex.: usa "papéis" em vez de "responsabilidades", ou omite/inclui algo diferente do Guia>` |
-| Secção do Guia que o comprova | `<secção>` |
-
----
-
+| Resposta obtida | A IA indicou três "papéis" (*Product Owner*, *Scrum Master* e *Equipa de Desenvolvimento*) e cinco eventos (*Sprint*, *Sprint Planning*, *Daily Scrum*, *Sprint Review* e *Sprint Retrospective*). |
+| Diferença, omissão ou termo desactualizado | A resposta utiliza o termo desactualizado **"papéis"** em vez de **"responsabilidades"** (*accountabilities*), e refere **"Equipa de Desenvolvimento"** em vez de **"Developers"** dentro de uma única *Scrum Team*. |
+| Secção do Guia que o comprova | *The Scrum Guide* (2020), secção **«Scrum Team»**. |
 ## 10. Dados pessoais
 
 Todos os dados de alunos, encarregados de educação e funcionários usados em testes, demonstração e versão publicada são **fictícios**, em cumprimento da Lei n.º 22/11, de 17 de Junho.
