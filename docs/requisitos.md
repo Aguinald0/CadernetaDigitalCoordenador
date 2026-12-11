@@ -4,7 +4,7 @@
 
 > \*\*Projecto:\*\* Caderneta Digital do Coordenador de Turno  
 
-> \*\*Grupo:\*\* G7 · \*\*Turma:\*\* M3 · \*\*ISPTEC · 2026/2027\*\*  
+> \*\*Grupo:G7\*\* G7 · \*\*Turma:\*\* M3 · \*\*ISPTEC · 2026/2027\*\*  
 
 > \*\*Base de Dados:\*\* PostgreSQL (dados 100% fictícios em cumprimento da Lei n.º 22/11)
 
