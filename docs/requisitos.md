@@ -102,5 +102,5 @@ O diagrama abaixo representa os actores do sistema e os casos de uso previstos, 
 
 
 
-!\[Diagrama de Casos de Uso UML da Caderneta Digital do Coordenador](./img/diagrama-casos-uso.png)
+!\[Diagrama de Casos de Uso UML da Caderneta Digital do Coordenador](/docs/img/diagrama-casos-uso.png)
 
