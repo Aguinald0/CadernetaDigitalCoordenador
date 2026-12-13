@@ -1,0 +1,46 @@
+[
+  {
+    "id": "m1",
+    "ocorrenciaId": "o1",
+    "alunoId": "a2",
+    "tipo": "Advertência escrita",
+    "descricao": "Rever as regras de segurança da oficina com o encarregado.",
+    "prazo": "2026-12-18",
+    "estado": "Em acompanhamento",
+    "encarregadoContactado": true,
+    "notas": "Encarregado informado por telefone."
+  },
+  {
+    "id": "m2",
+    "ocorrenciaId": "o1",
+    "alunoId": "a4",
+    "tipo": "Advertência verbal",
+    "descricao": "Reforçar o uso responsável do equipamento.",
+    "prazo": "2026-12-16",
+    "estado": "Pendente",
+    "encarregadoContactado": false,
+    "notas": ""
+  },
+  {
+    "id": "m3",
+    "ocorrenciaId": "o2",
+    "alunoId": "a3",
+    "tipo": "Mediação",
+    "descricao": "Participar numa conversa de mediação.",
+    "prazo": "2026-12-14",
+    "estado": "Cumprida",
+    "encarregadoContactado": false,
+    "notas": "Mediação concluída com sucesso."
+  },
+  {
+    "id": "m4",
+    "ocorrenciaId": "o3",
+    "alunoId": "a1",
+    "tipo": "Advertência verbal",
+    "descricao": "Rever pontualidade e horário escolar.",
+    "prazo": "2026-12-15",
+    "estado": "Pendente",
+    "encarregadoContactado": false,
+    "notas": ""
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "o1",
+    "data": "2026-12-12",
+    "hora": "10:15",
+    "local": "Oficina",
+    "tipo": "Incumprimento",
+    "gravidade": "Moderada",
+    "descricao": "Utilização de equipamento sem autorização durante a aula prática.",
+    "testemunhas": "Prof.ª Isabel",
+    "alunoIds": [
+      "a2",
+      "a4"
+    ],
+    "criadoPor": "u2"
+  },
+  {
+    "id": "o2",
+    "data": "2026-12-10",
+    "hora": "14:20",
+    "local": "Pátio",
+    "tipo": "Conflito",
+    "gravidade": "Leve",
+    "descricao": "Desentendimento verbal entre colegas, resolvido com mediação.",
+    "testemunhas": "Auxiliar João",
+    "alunoIds": [
+      "a3",
+      "a5"
+    ],
+    "criadoPor": "u2"
+  },
+  {
+    "id": "o3",
+    "data": "2026-12-07",
+    "hora": "08:05",
+    "local": "Sala 12",
+    "tipo": "Atraso",
+    "gravidade": "Leve",
+    "descricao": "Entrada após o início da primeira aula.",
+    "testemunhas": "Prof. Carlos",
+    "alunoIds": [
+      "a1"
+    ],
+    "criadoPor": "u2"
+  }
+]
