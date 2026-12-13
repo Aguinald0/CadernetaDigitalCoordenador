@@ -4,9 +4,9 @@
 
 > \*\*Projecto:\*\* Caderneta Digital do Coordenador de Turno  
 
-> \*\*Grupo:G7\*\* G7 · \*\*Turma:\*\* M3 · \*\*ISPTEC · 2026/2027\*\*  
+> \*\*Grupo:G14\*\* G14 · \*\*Turma:\*\* M3 · \*\*ISPTEC · 2026/2027\*\*  
 
-> \*\*Base de Dados:\*\* PostgreSQL (dados 100% fictícios em cumprimento da Lei n.º 22/11)
+> \*\*Base de Dados:\*\* Em Ficheiros (dados 100% fictícios em cumprimento da Lei n.º 22/11)
 
 
 
@@ -86,21 +86,10 @@ Com base nos pedidos do coordenador de turno e nos cenários de utilização, de
 
 \* \*\*RNF04 (Segurança e Protecção de Dados — Lei n.º 22/11):\*\* Palavras-passe encriptadas na base de dados PostgreSQL, controlo de permissões por perfil e utilização exclusiva de dados fictícios.
 
-\* \*\*RNF05 (Execução Local e Persistência):\*\* A aplicação deve executar localmente a partir do repositório seguindo as instruções do `README.md` e persistir os dados em PostgreSQL.
+\* \*\*RNF05 (Execução Local e Persistência):\*\* A aplicação deve executar localmente a partir do repositório seguindo as instruções do `README.md` e persistir os dados em ficheiros.
 
 
 
 \---
 
-
-
-\## 4. Diagrama de Casos de Uso (UML)
-
-
-
-O diagrama abaixo representa os actores do sistema e os casos de uso previstos, destacando as relações obrigatórias (`«include»`) para associar alunos às ocorrências e definir medidas, bem como a extensão opcional (`«extend»`) para o acompanhamento do estado das medidas aplicadas.
-
-
-
-!\[Diagrama de Casos de Uso UML da Caderneta Digital do Coordenador](/img/diagrama-casos-uso.png)
 
