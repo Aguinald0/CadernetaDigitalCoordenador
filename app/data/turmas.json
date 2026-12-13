@@ -1,0 +1,26 @@
+[
+  {
+    "id": "t1",
+    "nome": "10.ª Classe — Informática A",
+    "turno": "Manhã",
+    "curso": "Informática",
+    "classe": "10.ª",
+    "ativo": true
+  },
+  {
+    "id": "t2",
+    "nome": "11.ª Classe — Electricidade B",
+    "turno": "Tarde",
+    "curso": "Electricidade",
+    "classe": "11.ª",
+    "ativo": true
+  },
+  {
+    "id": "t3",
+    "nome": "12.ª Classe — Gestão C",
+    "turno": "Manhã",
+    "curso": "Gestão",
+    "classe": "12.ª",
+    "ativo": true
+  }
+]

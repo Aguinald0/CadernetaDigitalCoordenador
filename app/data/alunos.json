@@ -1,0 +1,74 @@
+[
+  {
+    "id": "a1",
+    "nome": "Amélia Manuel",
+    "processo": "2024-101",
+    "turmaId": "t1",
+    "encarregado": "Manuel António",
+    "contacto": "+244 923 000 101",
+    "ativo": true
+  },
+  {
+    "id": "a2",
+    "nome": "Bento José",
+    "processo": "2024-102",
+    "turmaId": "t1",
+    "encarregado": "Rosa José",
+    "contacto": "+244 923 000 102",
+    "ativo": true
+  },
+  {
+    "id": "a3",
+    "nome": "Carolina Pedro",
+    "processo": "2024-103",
+    "turmaId": "t1",
+    "encarregado": "Pedro Miguel",
+    "contacto": "+244 923 000 103",
+    "ativo": true
+  },
+  {
+    "id": "a4",
+    "nome": "Dário Francisco",
+    "processo": "2023-204",
+    "turmaId": "t2",
+    "encarregado": "Lúcia Francisco",
+    "contacto": "+244 923 000 204",
+    "ativo": true
+  },
+  {
+    "id": "a5",
+    "nome": "Eunice Paulo",
+    "processo": "2023-205",
+    "turmaId": "t2",
+    "encarregado": "Paulo José",
+    "contacto": "+244 923 000 205",
+    "ativo": true
+  },
+  {
+    "id": "a6",
+    "nome": "Fábio António",
+    "processo": "2023-206",
+    "turmaId": "t2",
+    "encarregado": "António Fábio",
+    "contacto": "+244 923 000 206",
+    "ativo": true
+  },
+  {
+    "id": "a7",
+    "nome": "Gisela Domingos",
+    "processo": "2022-307",
+    "turmaId": "t3",
+    "encarregado": "Domingos José",
+    "contacto": "+244 923 000 307",
+    "ativo": true
+  },
+  {
+    "id": "a8",
+    "nome": "Hélder Mateus",
+    "processo": "2022-308",
+    "turmaId": "t3",
+    "encarregado": "Mateus Paulo",
+    "contacto": "+244 923 000 308",
+    "ativo": true
+  }
+]

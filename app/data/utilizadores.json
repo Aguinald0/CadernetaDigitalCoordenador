@@ -1,0 +1,38 @@
+[
+  {
+    "id": "u1",
+    "nome": "Administrador",
+    "email": "admin@escola.ao",
+    "perfil": "Administrador",
+    "turno": "",
+    "ativo": true,
+    "passwordHash": "$2a$10$J71ZoEZrrXYMb951OmVRnOmkn0W2RXsQCchZXLVoNezTnSSYNHVdO"
+  },
+  {
+    "id": "u2",
+    "nome": "Coordenador de Turno",
+    "email": "coordenador@escola.ao",
+    "perfil": "Coordenador de Turno",
+    "turno": "Manhã",
+    "ativo": true,
+    "passwordHash": "$2a$10$aAe2U2eW8ffU.aJk4gGoDOn4mj0fUzAu1bXh1VnVXZbFFloF5wzoW"
+  },
+  {
+    "id": "u3",
+    "nome": "Direcção",
+    "email": "direccao@escola.ao",
+    "perfil": "Direcção",
+    "turno": "",
+    "ativo": true,
+    "passwordHash": "$2a$10$lt2ijyIMRD5W3gHzfxyM/O.lnss/.k9Z6XxwxMxA7jDjCMQRy9FLe"
+  },
+  {
+    "id": "ce049063-e509-4253-8acc-cc103c1edef0",
+    "nome": "Kélcio",
+    "email": "ssabonete156@gmail.com",
+    "perfil": "Direcção",
+    "turno": "",
+    "ativo": true,
+    "passwordHash": "$2a$10$gQw9ota5Ga.mvGhG5k3HcuepCBT6eJ6pYCr3HzIstqBpH8msmT3sm"
+  }
+]
